@@ -1,0 +1,43 @@
+{
+  "name": "axiom-feed",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next-auth": "^5.0.0-beta.25",
+    "@auth/prisma-adapter": "^2.7.4",
+    "@prisma/client": "^6.4.1",
+    "openai": "^4.78.0",
+    "rss-parser": "^3.13.0",
+    "cheerio": "^1.0.0",
+    "node-cron": "^3.0.3",
+    "zustand": "^5.0.3",
+    "recharts": "^2.15.0",
+    "crypto-js": "^4.2.0",
+    "bcryptjs": "^2.4.3",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/node-cron": "^3.0.11",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/crypto-js": "^4.2.2",
+    "eslint": "^8",
+    "eslint-config-next": "^14.2.0",
+    "prisma": "^6.4.1",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "postcss": "^8"
+  }
+}
